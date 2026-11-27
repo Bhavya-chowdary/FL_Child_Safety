@@ -1,0 +1,15 @@
+{
+  "name": "safe-pickup-capstone",
+  "private": true,
+  "scripts": {
+    "dev": "concurrently \"npm run dev --prefix backend\" \"npm run dev --prefix frontend\"",
+    "install:all": "npm install --prefix backend && npm install --prefix frontend"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "Full-stack child pickup security management system",
+  "devDependencies": {
+    "concurrently": "^9.2.1"
+  }
+}

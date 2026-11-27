@@ -1,0 +1,39 @@
+
+# Node modules
+node_modules/
+**/node_modules/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Build output
+dist/
+build/
+target/
+coverage/
+
+# Logs
+*.log
+npm-debug.log*
+
+# Database files (generated/local data)
+*.db
+*.sqlite
+*.sqlite3
+
+# Temporary files
+.DS_Store
+Thumbs.db
+*.tmp
+
+# IDE settings
+.idea/
+.vscode/
+
+# Python
+__pycache__/
+*.pyc
+venv/
+.venv/
